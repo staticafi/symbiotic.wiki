@@ -7,7 +7,7 @@ slicer     | succ | timeout (60s) | error
 new slicer | 5121 |     314       | 648
 old slicer | 4869 |    1211       | 3
 
-In this measurement is the new slicer 8.43 times faster on average than the old one (on benchmarks that both slicers sliced in 60 seconds, i. e. [timeouts and errors excluded](../times-no-optimizations.txt)). The new slicer sliced away around 20% of nodes on average from a dependence graph.
+In this measurement is the new slicer 8.43 times faster on average than the old one (on benchmarks that both slicers sliced in 60 seconds, i. e. [timeouts and errors excluded](https://github.com/staticafi/symbiotic/wiki/times-no-optimizations.txt)). The new slicer sliced away around 20% of nodes on average from a dependence graph.
 
 Unfortunately, there are some issues in measuring number of instructions sliced away by old slicer at the moment, so these numbers will be measured in the future.
 
@@ -21,8 +21,8 @@ New slicer sliced away on average 41% of nodes from dependence graph
 
 The data from measurements are here:
 
-* [no code optimizations, all data](../raw-data-no-optimizations.txt)
-* [no code optimizations, without timeouts and errors (subset of all data)](../times-no-optimizations.txt)
-* [no code optimizations, nodes sliced (new slicer)](../sliced-new-no-optimizations.txt)
-* [code optimized, nodes sliced (new slicer)](../sliced-new.txt)
+* [no code optimizations, all data](https://github.com/staticafi/symbiotic/wiki/raw-data-no-optimizations.txt)
+* [no code optimizations, without timeouts and errors (subset of all data)](https://github.com/staticafi/symbiotic/wiki/times-no-optimizations.txt)
+* [no code optimizations, nodes sliced (new slicer)](https://github.com/staticafi/symbiotic/wiki/sliced-new-no-optimizations.txt)
+* [code optimized, nodes sliced (new slicer)](https://github.com/staticafi/symbiotic/wiki/sliced-new.txt)
 
