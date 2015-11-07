@@ -9,7 +9,7 @@ old slicer | 3853 |    1211       | 3
 
 In this measurement is the new slicer 8.43 times faster on average than the old one (on benchmarks that both slicers sliced in 60 seconds, i. e. [timeouts and errors excluded](https://github.com/staticafi/symbiotic/wiki/times-no-optimizations.txt)). The new slicer sliced away around 20% of nodes on average from a dependence graph.
 
-Unfortunately, there are some issues in measuring number of instructions sliced away by old slicer at the moment, so these numbers will be measured in the future.
+Unfortunately, there are some issues in measuring number of instructions sliced away by the old slicer at the moment. These numbers will be measured in the future.
 
 Running optimizations before slicing can have positive effect on the number of sliced nodes. We ran CFG simplification and interprocedural constant propagation on code before slicing and we got following numbers:
 
