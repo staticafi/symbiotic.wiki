@@ -4,8 +4,8 @@ We compared the slicers (release 3.0.1) on benchmarks from sv-comp (https://gith
 
 slicer     | succ | timeout (60s) | error
 -----------|------|---------------|----
-new slicer | 5121 |     314       | 648
-old slicer | 4869 |    1211       | 3
+new slicer | 4016 |     314       | 647
+old slicer | 3853 |    1211       | 3
 
 In this measurement is the new slicer 8.43 times faster on average than the old one (on benchmarks that both slicers sliced in 60 seconds, i. e. [timeouts and errors excluded](https://github.com/staticafi/symbiotic/wiki/times-no-optimizations.txt)). The new slicer sliced away around 20% of nodes on average from a dependence graph.
 
