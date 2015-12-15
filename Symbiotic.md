@@ -1,0 +1,57 @@
+# Welcome to the symbiotic wiki!
+
+Symbiotic is a tool for verifying computer programs. At this moment it can verify only reachability property, but we're in the process of extending Symbiotic to verify properties that can be described by finite state automata [1]. It uses three well-know techniques - instrumentation, slicing and symbolic execution. We use LLVM (https://llvm.org) as program representation. Symbiotic is highly modular and not all of its components can be found in this repository. Nevertheless, this repository contains a build script that automatically downloads and builds all required components. Also tarballs with Symbiotic distribution are present in this repository.
+
+## Getting started
+### Downloading Symbiotic
+Tarball with Symbiotic distribution can be downloaded from https://github.com/staticafi/symbiotic/releases
+After unpacking, Symbiotic is ready to go.
+
+### Building Symbiotic
+Building
+
+First of all you must clone the repository:
+```
+$ git clone https://github.com/staticafi/symbiotic
+```
+Then you can run symbiotic-build.sh script.
+
+```
+$ symbiotic-build.sh make_options
+```
+Where make_options are arguments that will be passed to 'make' program while building. Symbiotic must be built in other directory than the sources. A full example:
+
+```
+$ git clone https://github.com/staticafi/symbiotic
+$ mkdir build
+$ cd build
+$ ../symbiotic/symbiotic-build.sh -j4
+```
+
+Result is to be in build/install directory and is under git control, so you
+can see the differences between versions or make an archive using git archive
+command.
+
+If you need to specify paths to header files or libraries, you can do it
+by passing CFLAGS, CPPFLAGS, LDFLAGS environment variables either by exporting
+them beforehand, or by passing them as make options (e. g. CFLAGS='-g')
+
+### Running Symbiotic
+
+Running Symbiotic is very easy. Just give it a C program:
+
+```
+$ ./symbiotic file.c
+```
+
+To check all available options, just run:
+
+```
+$ ./symbiotic --help
+```
+### Symbiotic Components
+
+All components can be found at https://github.com/staticafi with the only exception of slicer, that can be found at https://github.com/mchalupa/dg (it will be moved to staticafi in the future though)
+
+------------------------------------------------
+[1] Slabý, Jiří and Strejček, Jan and Trtík, Marek. _Checking Properties Described by State Machines: On Synergy of Instrumentation, Slicing, and Symbolic Execution_. http://is.muni.cz/repo/984069/sse.pdf
