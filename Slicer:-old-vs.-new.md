@@ -1,3 +1,7 @@
+WARNING: THE DATA ARE OUTDATED
+
+-----------------------------------------------
+
 ### Old and new slicer comparsion
 
 We compared the slicers (release 3.0.1) on benchmarks from sv-comp (https://github.com/dbeyer/sv-benchmarks, revision fcb5ce1). The code was linked with lib.bc as in normal symbiotic runs (actually, we just ran symbiotic without symbolic execution). Following numbers are for runs with no optimizations performed on the code before slicing (measured data can be found at the end of this document):
