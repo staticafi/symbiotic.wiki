@@ -8,7 +8,6 @@ Tarball with Symbiotic distribution can be downloaded from https://github.com/st
 After unpacking, Symbiotic is ready to go.
 
 ### Building Symbiotic
-Building
 
 First of all you must clone the repository:
 ```
