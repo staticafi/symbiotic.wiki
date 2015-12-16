@@ -1,6 +1,6 @@
 # Welcome to the symbiotic wiki!
 
-Symbiotic is a tool for verifying computer programs. At this moment it can verify only reachability property, but we're in the process of extending Symbiotic to verify properties that can be described by finite state automata [1]. It uses three well-know techniques - instrumentation, slicing and symbolic execution. We use LLVM (https://llvm.org) as program representation. Symbiotic is highly modular and not all of its components can be found in this repository. Nevertheless, this repository contains a build script that automatically downloads and builds all required components. Also tarballs with Symbiotic distribution are present in this repository.
+Symbiotic is a tool for analysis of computer programs. At this moment it can check only reachability property, but we're in the process of extending Symbiotic to handle more properties, namely these described by finite state machines [1]. Symbiotic uses three well-know techniques: instrumentation, slicing, and symbolic execution. We use LLVM (https://llvm.org) as program representation. Symbiotic is highly modular and not all of its components can be found in this repository. Nevertheless, this repository contains a build script that automatically downloads and builds all required components. Also tarballs with Symbiotic distribution are present in this repository.
 
 ## Getting started
 ### Downloading Symbiotic
@@ -33,7 +33,7 @@ command.
 
 If you need to specify paths to header files or libraries, you can do it
 by passing CFLAGS, CPPFLAGS, LDFLAGS environment variables either by exporting
-them beforehand, or by passing them as make options (e. g. CFLAGS='-g')
+them beforehand, or by passing them as make options (e.g. CFLAGS='-g')
 
 ### Running Symbiotic
 
@@ -43,7 +43,7 @@ Running Symbiotic is very easy. Just give it a C program:
 $ ./symbiotic file.c
 ```
 
-To check all available options, just run:
+To see all available options, just run:
 
 ```
 $ ./symbiotic --help
