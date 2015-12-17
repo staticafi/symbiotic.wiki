@@ -16,7 +16,7 @@ $ git clone https://github.com/staticafi/symbiotic
 Then you can run symbiotic-build.sh script.
 
 ```
-$ symbiotic-build.sh make_options
+$ symbiotic/symbiotic-build.sh make_options
 ```
 Where make_options are arguments that will be passed to 'make' program while building. Symbiotic must be built in other directory than the sources. A full example:
 
@@ -26,7 +26,6 @@ $ mkdir build
 $ cd build
 $ ../symbiotic/symbiotic-build.sh -j4
 ```
-
 Result is to be in build/install directory and is under git control, so you
 can see the differences between versions or make an archive using git archive
 command.
@@ -50,7 +49,11 @@ $ ./symbiotic --help
 ```
 ### Symbiotic Components
 
-All components can be found at https://github.com/staticafi with the only exception of slicer, that can be found at https://github.com/mchalupa/dg (it will be moved to staticafi in the future though)
+Components of Symbiotic can be found at https://github.com/staticafi with the only exception of slicer, that can be found at https://github.com/mchalupa/dg (it will be moved to _staticafi_ in the future though). All parts of Symbiotic are open-source projects and are licensed under various open-source licenses (GPL, MIT license, University of Illinois Open Source license)
+
+## Contact
+
+For more information send an e-mail to: <statica@fi.muni.cz>. We'll be happy to answer your questions :)
 
 ------------------------------------------------
 [1] Slabý, Jiří and Strejček, Jan and Trtík, Marek. _Checking Properties Described by State Machines: On Synergy of Instrumentation, Slicing, and Symbolic Execution_. http://is.muni.cz/repo/984069/sse.pdf
