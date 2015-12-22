@@ -41,6 +41,7 @@ Running Symbiotic is very easy. Just give it a C program:
 ```
 $ ./symbiotic file.c
 ```
+In the case that something went wrong, try running symbiotic with --debug=OPT where OPT is one of: compile, slicer, prepare
 
 To see all available options, just run:
 
