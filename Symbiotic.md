@@ -45,7 +45,17 @@ Running Symbiotic is very easy. Just give it a C program:
 ```
 $ ./symbiotic file.c
 ```
-In the case that something went wrong, try running symbiotic with --debug=OPT where OPT is one of: compile, slicer, prepare
+In the case that something went wrong, try running symbiotic with --debug=OPT where OPT is one of: compile, slicer, prepare. When the source code does not contain everything to compile (i. e. it includes some headers), you can use CFLAGS and CPPFLAGS environment variables to pass additional options to compiler (clang). Either export them before running Symbiotic, or on one line:
+
+```
+CPPFLAGS='-I /lib/gcc/include' ./symbiotic file.c
+```
+
+If the program is split to more files, you can give Symbiotic all the files. At least one of them must contain the 'main' function.
+
+```
+./symbiotic main.c additional_definitions.c lib.c
+```
 
 To see all available options, just run:
 
