@@ -4,7 +4,7 @@
 >We participated in SV-COMP 2016 with this particular release: https://github.com/staticafi/symbiotic/releases/tag/3.0.1 and we won a bronze medal in Arrays category! Complete results can be found here: http://sv-comp.sosy-lab.org/2016/results/results-verified/
 
 ## What is Symbiotic?
-Symbiotic is a tool for analysis of computer programs. At this moment it can check only reachability property, but we're in the process of extending Symbiotic to handle more properties, namely these described by finite state machines [1]. Symbiotic uses three well-know techniques: instrumentation, slicing, and symbolic execution. We use LLVM (https://llvm.org) as program representation. Symbiotic is highly modular and not all of its components can be found in this repository. Nevertheless, this repository contains a build script that automatically downloads and builds all required components. Also tarballs with Symbiotic distribution are present in this repository.
+Symbiotic is a tool for analysis of computer programs. At this moment it can check only reachability property, but we're in the process of extending Symbiotic to handle more properties, namely these described by finite state machines [1]. Symbiotic uses three well-know techniques: instrumentation, slicing, and symbolic execution [2]. We use LLVM (https://llvm.org) as program representation. Symbiotic is highly modular and not all of its components can be found in this repository. Nevertheless, this repository contains a build script that automatically downloads and builds all required components. Also tarballs with Symbiotic distribution are present in this repository.
 
 ## Getting started
 ### Downloading Symbiotic
@@ -72,3 +72,4 @@ For more information send an e-mail to: <statica@fi.muni.cz>. We'll be happy to 
 
 ------------------------------------------------
 [1] Slabý, Jiří and Strejček, Jan and Trtík, Marek. _Checking Properties Described by State Machines: On Synergy of Instrumentation, Slicing, and Symbolic Execution_. http://is.muni.cz/repo/984069/sse.pdf
+[2] http://www.fi.muni.cz/~xstrejc/publications/tacas2016symbiotic_preprint.pdf
