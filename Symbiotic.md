@@ -72,4 +72,5 @@ For more information send an e-mail to: <statica@fi.muni.cz>. We'll be happy to 
 
 ------------------------------------------------
 [1] Slabý, Jiří and Strejček, Jan and Trtík, Marek. _Checking Properties Described by State Machines: On Synergy of Instrumentation, Slicing, and Symbolic Execution_. http://is.muni.cz/repo/984069/sse.pdf
+
 [2] http://www.fi.muni.cz/~xstrejc/publications/tacas2016symbiotic_preprint.pdf
