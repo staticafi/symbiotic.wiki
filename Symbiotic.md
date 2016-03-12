@@ -20,17 +20,11 @@ $ git clone https://github.com/staticafi/symbiotic
 Then you can run symbiotic-build.sh script.
 
 ```
-$ symbiotic/symbiotic-build.sh make_options
+$ cd symbiotic
+$ ./symbiotic-build.sh make_options
 ```
-Where make_options are arguments that will be passed to 'make' program while building. Symbiotic must be built in other directory than the sources. A full example:
-
-```
-$ git clone https://github.com/staticafi/symbiotic
-$ mkdir build
-$ cd build
-$ ../symbiotic/symbiotic-build.sh -j4
-```
-Result is to be in build/install directory and is under git control, so you
+Where make_options are arguments that will be passed to 'make' program while building.
+Result is to be in install/ directory and is under git control, so you
 can see the differences between versions or make an archive using git archive
 command.
 
